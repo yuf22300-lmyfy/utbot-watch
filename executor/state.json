@@ -1,9 +1,9 @@
 {
-  "ts": "2026-11-30T23:18:20.568Z",
+  "ts": "2026-12-01T11:57:03.743Z",
   "live": false,
   "inst": "ETH-USDT-SWAP",
   "lev": 2,
-  "eq": 152.74785143093823,
+  "eq": 148.89614859180375,
   "posCt": -1,
   "engineDir": -1,
   "desiredCt": 1,
@@ -12,7 +12,7 @@
     "mode=DRY-RUN (executor/ENABLE != LIVE) — no orders will be placed",
     "posMode=long_short_mode",
     "inst=ETH-USDT-SWAP ctVal=0.1 lev=2x minEq=80",
-    "equity=152.75USDT pos=-1ct engineDir=-1",
+    "equity=148.90USDT pos=-1ct engineDir=-1",
     "position matches engine (hysteresis ok) — nothing to do"
   ]
 }

@@ -1,9 +1,9 @@
 {
-  "ts": "2026-12-04T23:52:47.544Z",
+  "ts": "2026-12-05T05:43:18.836Z",
   "live": false,
   "inst": "ETH-USDT-SWAP",
   "lev": 2,
-  "eq": 178.38978286706248,
+  "eq": 179.36602604745957,
   "posCt": -1,
   "engineDir": -1,
   "desiredCt": 2,
@@ -12,7 +12,7 @@
     "mode=DRY-RUN (executor/ENABLE != LIVE) — no orders will be placed",
     "posMode=long_short_mode",
     "inst=ETH-USDT-SWAP ctVal=0.1 lev=2x minEq=80",
-    "equity=178.39USDT pos=-1ct engineDir=-1",
+    "equity=179.37USDT pos=-1ct engineDir=-1",
     "DRY ORDER OPEN-SHORT sell 2ct (body={\"instId\":\"ETH-USDT-SWAP\",\"tdMode\":\"isolated\",\"side\":\"sell\",\"posSide\":\"short\",\"ordType\":\"market\",\"sz\":\"2\"})"
   ]
 }

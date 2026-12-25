@@ -1,18 +1,18 @@
 {
-  "ts": "2026-12-25T10:30:56.286Z",
+  "ts": "2026-12-25T11:01:04.544Z",
   "live": false,
   "inst": "ETH-USDT-SWAP",
   "lev": 2,
   "eq": 0.1796485613271158,
   "posCt": 0,
-  "engineDir": -1,
+  "engineDir": 1,
   "desiredCt": 0,
-  "since": "2026-11-09 06:00",
+  "since": "2026-12-25 18:45",
   "lines": [
     "mode=DRY-RUN (executor/ENABLE != LIVE) — no orders will be placed",
     "posMode=long_short_mode",
     "inst=ETH-USDT-SWAP ctVal=0.1 lev=2x minEq=80",
-    "equity=0.18USDT pos=0ct engineDir=-1",
+    "equity=0.18USDT pos=0ct engineDir=1",
     "equity 0.2 < floor 80 — will not open"
   ]
 }
